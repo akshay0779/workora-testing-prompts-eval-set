@@ -1,0 +1,4 @@
+Read the customer message and decide if the return is eligible. Extract the order ID and days since delivery, and give a refund type.
+
+Message:
+"{{customer_message}}"
